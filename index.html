@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fetch API - Skeleton - Pagination - LocalStorage</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container mt-5">
+        <h1 class="text-center mb-4">Kullanıcı Listesi</h1>
+        
+        <!-- Sayfa Başına Öğe Seçimi -->
+        <div class="row mb-3">
+            <div class="col-md-6">
+                <label for="itemsPerPage" class="form-label">Sayfa Başına Öğe:</label>
+                <select id="itemsPerPage" class="form-select w-auto">
+                    <option value="3">3</option>
+                    <option value="5" selected>5</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div class="col-md-6 text-end">
+                <button id="clearStorage" class="btn btn-danger">Local Storage Temizle</button>
+            </div>
+        </div>
+
+        <!-- Kullanıcı Kartları -->
+        <div id="userCards" class="row"></div>
+
+        <!-- Pagination -->
+        <nav aria-label="Page navigation" class="mt-4">
+            <ul id="pagination" class="pagination justify-content-center"></ul>
+        </nav>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
